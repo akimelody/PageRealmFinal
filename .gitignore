@@ -1,0 +1,46 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.local
+*.log
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# React
+client/.env
+client/.env.*.local
+client/.DS_Store
+
+# Java / Maven / Gradle / Spring
+target/
+build/
+out/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.mvn/wrapper/maven-wrapper.jar
+.springBeans
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Backend env
+server/.env
+server/src/main/resources/application-*.yml
+server/src/main/resources/application-*.properties
+server/src/main/resources/application.yml
+server/src/main/resources/application.properties
+
+# Misc
+*.bak

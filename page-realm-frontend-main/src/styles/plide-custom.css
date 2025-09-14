@@ -1,0 +1,10 @@
+/* 可放 src/styles/splide-custom.css 再在 main.jsx import */
+.t-c-banner-slider .splide__arrow {
+  @apply bg-white/70 hover:bg-white shadow rounded-full w-10 h-10;
+}
+.t-c-banner-slider .splide__pagination__page {
+  @apply w-2.5 h-2.5 rounded-full bg-neutral-300 opacity-70;
+}
+.t-c-banner-slider .splide__pagination__page.is-active {
+  @apply bg-[#C86B42] opacity-100 scale-110;
+} 

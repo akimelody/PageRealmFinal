@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# 若你要用 Git LFS，安裝後解除註解以下三行
+# *.png filter=lfs diff=lfs merge=lfs -text
+# *.jpg filter=lfs diff=lfs merge=lfs -text
+# *.pdf filter=lfs diff=lfs merge=lfs -text
